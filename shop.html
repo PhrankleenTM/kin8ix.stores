@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/brand/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="application-name" content="Kin8ix E-Commerce" />
+    <meta property="og:site_name" content="Kin8ix E-Commerce" />
+    <meta property="og:image" content="https://br-bitter-mode-bexufl60.storage.c-9.us-east-2.aws.neon.tech/uploads/site/kin8ix-og-1200x630-dark.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kin8ix E-Commerce" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://br-bitter-mode-bexufl60.storage.c-9.us-east-2.aws.neon.tech/uploads/site/kin8ix-og-1200x630-dark.png" />
+
+    <title>Shop All Gadgets — Kin8ix E-Commerce</title>
+    <meta name="description" content="Shop phones, tablets, laptops, gaming, audio, wearables and accessories at Kin8ix E-Commerce. Nationwide delivery." />
+    <link rel="canonical" href="/shop.html" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-header></div>
+    <main id="main">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-top: 24px">
+          <a href="/">Home</a><span>/</span><span data-breadcrumb-current>Shop</span>
+        </nav>
+        <div class="page-head">
+          <h1 data-shop-title>All Products</h1>
+          <p data-shop-subtitle>Authentic gadgets, delivered nationwide.</p>
+        </div>
+        <div class="shop-layout">
+          <aside class="shop-sidebar" data-filters>
+            <form data-filter-form>
+              <div class="filter-group">
+                <h3>Search</h3>
+                <input class="input" type="search" name="q" placeholder="Search products" />
+              </div>
+              <div class="filter-group">
+                <h3>Category</h3>
+                <div data-category-options class="filter-options"></div>
+              </div>
+              <div class="filter-group">
+                <h3>Brand</h3>
+                <div data-brand-options class="filter-options"></div>
+              </div>
+              <div class="filter-group">
+                <h3>Price (₦)</h3>
+                <div class="filter-price">
+                  <input class="input" type="number" name="minPrice" min="0" step="1000" placeholder="Min" />
+                  <input class="input" type="number" name="maxPrice" min="0" step="1000" placeholder="Max" />
+                </div>
+              </div>
+              <div class="filter-group">
+                <label class="checkbox"><input type="checkbox" name="inStock" value="1" /> In stock only</label>
+              </div>
+              <div class="filter-actions">
+                <button class="btn btn-dark btn-block" type="submit">Apply filters</button>
+                <button class="btn btn-ghost btn-block" type="button" data-clear-filters>Clear all</button>
+              </div>
+            </form>
+          </aside>
+
+          <section>
+            <div class="shop-toolbar">
+              <span data-result-count>Loading…</span>
+              <div class="shop-toolbar__right">
+                <button class="btn btn-outline btn-sm shop-filter-toggle" type="button" data-open-filters>Filters</button>
+                <select class="select select-sm" data-sort aria-label="Sort products">
+                  <option value="newest">Newest first</option>
+                  <option value="popular">Most popular</option>
+                  <option value="price_asc">Price: low to high</option>
+                  <option value="price_desc">Price: high to low</option>
+                  <option value="name_asc">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+            <div class="product-grid" data-products></div>
+            <div class="pagination" data-pagination></div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <div data-footer></div>
+    <script type="module" src="js/pages/shop.js"></script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+:root {
+  --brand: #0b1220;
+  --brand-soft: #131d33;
+  --brand-ink: #eef2f9;
+  --gold: #d4a017;
+  --gold-dark: #a97c0c;
+  --gold-soft: #fbf3dc;
+  --accent: #d4a017;
+
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #f1f3f8;
+  --line: #e3e7ef;
+  --line-strong: #cbd3e1;
+
+  --text: #101827;
+  --text-soft: #4b5568;
+  --muted: #7a8496;
+  --danger: #c4321f;
+  --danger-soft: #fdecea;
+  --success: #15803d;
+  --success-soft: #e8f6ee;
+  --warning: #b45309;
+  --warning-soft: #fdf3e3;
+  --info: #1d4ed8;
+  --info-soft: #e8eefc;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(16, 24, 39, 0.06);
+  --shadow-sm: 0 2px 8px rgba(16, 24, 39, 0.07);
+  --shadow: 0 10px 30px rgba(16, 24, 39, 0.1);
+  --shadow-lg: 0 24px 60px rgba(16, 24, 39, 0.18);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --container: 1240px;
+  --header-h: 72px;
+
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Plus Jakarta Sans", var(--font-sans);
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --speed: 180ms;
+
+  --z-header: 80;
+  --z-drawer: 90;
+  --z-modal: 100;
+  --z-toast: 110;
+}
+
+@media (min-width: 768px) {
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../fonts/PlusJakartaSans-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+    --header-h: 84px;
+  }
+}

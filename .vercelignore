@@ -1,0 +1,6 @@
+# API and repo-only files are not part of the static deployment.
+backend/
+.github/
+node_modules/
+*.md
+.gitignore

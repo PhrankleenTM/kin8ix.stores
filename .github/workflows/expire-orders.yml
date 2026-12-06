@@ -1,0 +1,24 @@
+name: Expire pending orders
+
+# Runs every 10 minutes. Configure the repository secrets:
+#   API_BASE_URL  e.g. https://king-api.onrender.com
+#   CRON_SECRET   same value as the API CRON_SECRET env var
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+
+jobs:
+  expire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call expire-orders endpoint
+        run: |
+          if [ -z "${{ secrets.API_BASE_URL }}" ]; then
+            echo "API_BASE_URL secret is not set; skipping."; exit 0
+          fi
+          curl --fail --silent --show-error \
+            --request POST \
+            --header "x-cron-secret: ${{ secrets.CRON_SECRET }}" \
+            --max-time 60 \
+            "${{ secrets.API_BASE_URL }}/api/internal/expire-orders"

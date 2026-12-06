@@ -1,0 +1,50 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/brand/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="application-name" content="Kin8ix E-Commerce" />
+    <meta property="og:site_name" content="Kin8ix E-Commerce" />
+    <meta property="og:image" content="https://br-bitter-mode-bexufl60.storage.c-9.us-east-2.aws.neon.tech/uploads/site/kin8ix-og-1200x630-dark.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kin8ix E-Commerce" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://br-bitter-mode-bexufl60.storage.c-9.us-east-2.aws.neon.tech/uploads/site/kin8ix-og-1200x630-dark.png" />
+
+    <title>Verify email â€” Kin8ix E-Commerce</title>
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+  </head>
+  <body data-page="verify">
+    <main class="auth-wrap">
+      <div class="auth-card" data-verify>
+        <a class="brand" href="/"><img src="/images/brand/kin8ix-logo-light.png" alt="Kin8ix E-Commerce" /></a>
+        <h1>Verify your email</h1>
+        <p class="sub">Confirm your email address to activate your account.</p>
+        <div data-verify-result>
+          <div class="skeleton" style="height: 90px; border-radius: 12px"></div>
+        </div>
+        <form data-resend class="stack" novalidate style="margin-top: 20px">
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" required autocomplete="email" />
+          </div>
+          <button class="btn btn-outline btn-block" type="submit">Resend verification email</button>
+        </form>
+      </div>
+    </main>
+    <script type="module" src="js/pages/auth.js"></script>
+  </body>
+</html>
+
