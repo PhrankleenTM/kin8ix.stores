@@ -1684,6 +1684,12 @@ body.drawer-open .drawer {
   }
   .hero-content h1 { font-size: clamp(24px, 8vw, 34px); }
 
+  input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
   .product-card__price { flex-wrap: wrap; gap: 2px 6px; }
   .product-card__price .now { flex: 1 0 100%; }
   .product-card__price .was { order: 2; font-size: 11px; }
