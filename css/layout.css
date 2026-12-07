@@ -468,6 +468,7 @@ body.drawer-open .drawer {
   display: flex;
   gap: 8px;
   margin-top: var(--space-3);
+  margin-bottom: var(--space-3);
 }
 
 .newsletter-form input {
