@@ -114,7 +114,7 @@ export async function initFooter() {
         newsletter,
         el(
           "ul",
-          { class: "footer-contact", style: "margin-top:16px" },
+          { class: "footer-contact", style: "margin-top:24px" },
           contact.phones?.[0] ? el("li", {}, icon("phone"), contact.phones[0]) : null,
           contact.supportEmail ? el("li", {}, icon("mail"), contact.supportEmail) : null,
           contact.address ? el("li", {}, icon("pin"), contact.address) : null
