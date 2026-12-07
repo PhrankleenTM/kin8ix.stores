@@ -88,8 +88,12 @@ api.del = (path, options) => api(path, { ...options, method: "DELETE" });
 
 export function errorMessage(err) {
   if (!err) return "Something went wrong.";
-  if (err.code === "stock_unavailable" && Array.isArray(err.details) && err.details.length) {
-    return err.details.map((d) => d.reason).join(" ");
+  if (Array.isArray(err.details) && err.details.length) {
+    const details = err.details
+      .map((d) => (d.path ? `${d.path}: ${d.message}` : d.reason || d.message))
+      .filter(Boolean)
+      .join("; ");
+    if (details) return `${err.message || "Request failed"} (${details})`;
   }
   return err.message || "Something went wrong.";
 }
