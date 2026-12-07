@@ -115,7 +115,7 @@ export async function initFooter() {
         el(
           "ul",
           { class: "footer-contact", style: "margin-top:24px" },
-          contact.phones?.[0] ? el("li", {}, icon("phone"), contact.phones[0]) : null,
+          contact.phones?.[0] ? el("li", { style: "margin-top:8px" }, icon("phone"), contact.phones[0]) : null,
           contact.supportEmail ? el("li", {}, icon("mail"), contact.supportEmail) : null,
           contact.address ? el("li", {}, icon("pin"), contact.address) : null
         )

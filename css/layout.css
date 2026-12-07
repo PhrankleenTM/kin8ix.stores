@@ -359,6 +359,10 @@ body.drawer-open .drawer {
   margin-top: var(--space-9);
 }
 
+.site-footer .container {
+  padding-left: var(--space-6);
+}
+
 .footer-grid {
   display: grid;
   gap: var(--space-6);
