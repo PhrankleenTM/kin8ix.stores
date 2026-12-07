@@ -60,6 +60,37 @@ function renderHero(banners) {
     if (slides.length > 1) timer = setInterval(() => go(current + 1), 6000);
   };
 
+  let touchX = null;
+  let touchY = null;
+  track.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length !== 1) return;
+      touchX = e.touches[0].clientX;
+      touchY = e.touches[0].clientY;
+      clearInterval(timer);
+    },
+    { passive: true }
+  );
+  track.addEventListener(
+    "touchend",
+    (e) => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      const dy = e.changedTouches[0].clientY - touchY;
+      touchX = null;
+      touchY = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(current + (dx < 0 ? 1 : -1));
+      restart();
+    },
+    { passive: true }
+  );
+  track.addEventListener("touchcancel", () => {
+    touchX = null;
+    touchY = null;
+    restart();
+  });
+
   track.append(dots);
   mount.replaceChildren(track);
   restart();
