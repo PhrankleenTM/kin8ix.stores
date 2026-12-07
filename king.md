@@ -338,6 +338,7 @@ Linked the project to Neon (`twilight-base-12891208`, production branch) with `n
 - Performance: product-card images reuse Cloudinary's `f_auto,q_auto` transform at `w_400` instead of `w_800`, and lazy images request `decoding="async"`.
 - Account tabs now load their data in `setTab` (and on `hashchange`), so returning to Orders re-fetches from the API instead of showing the stale empty state; `main` shares the same `loadTabData` helper.
 - On screens below 900px the account sidebar becomes a horizontal, scrollable tab bar (`position: static`, no sticky overlay), so it no longer covers page content while scrolling.
+- The header account action now shows the signed-in user's avatar (when set) in place of the generic user icon, with their first name underneath; the mobile rule still hides only text labels, not the avatar.
 - Admin tables now serialize DOM-returning cell renderers (`statusBadge`) with `outerHTML` instead of printing `[object HTMLSpanElement]`; the order detail status row does the same.
 - Category image upload: the admin upload only fills the URL field until the form is saved. The uploaded Phones image was attached to `categories.image_url` directly, and the upload toast now says "click Save to apply".
 - Added mock category artwork (gradient + line-icon SVGs in `images/categories/`, uploaded to Neon Object Storage) and set every top-level category's `image_url`, so the home "Shop by category" cards show images instead of letters.

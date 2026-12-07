@@ -140,6 +140,21 @@
   height: 21px;
 }
 
+.header-action__icon {
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+}
+
+.header-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
 .header-action .count-badge {
   position: absolute;
   top: 2px;
@@ -1655,7 +1670,7 @@ body.drawer-open .drawer {
 @media (max-width: 640px) {
   .header-main { gap: var(--space-2); }
   .header-action { padding: 6px 7px; }
-  .header-action > span:not(.count-badge) { display: none; }
+  .header-action > span:not(.count-badge):not(.header-action__icon) { display: none; }
   .brand { font-size: 16px; gap: 6px; }
 
   .hero { min-height: 300px; }

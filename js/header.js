@@ -62,10 +62,11 @@ export async function initHeader() {
   cartBadge.hidden = cartCount() === 0;
   cartBadge.textContent = String(cartCount());
 
+  const accountIcon = el("span", { class: "header-action__icon" }, icon("user"));
   const accountAction = el(
     "a",
     { class: "header-action", href: "/login.html", "data-account-link": "" },
-    icon("user"),
+    accountIcon,
     el("span", { "data-account-label": "", text: "Sign in" })
   );
 
@@ -236,6 +237,11 @@ export async function initHeader() {
   if (user) {
     const label = document.querySelector("[data-account-label]");
     if (label) label.textContent = (user.name || "Account").split(" ")[0];
+    if (user.avatarUrl) {
+      accountIcon.replaceChildren(
+        el("img", { class: "header-avatar", src: user.avatarUrl, alt: "" })
+      );
+    }
     accountAction.href = "/account.html";
     const drawerAccount = document.querySelector("[data-drawer-account]");
     if (drawerAccount) {
