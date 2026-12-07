@@ -7,7 +7,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-RENDER-SERVICE.onrender.com/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://kin8ix-stores.onrender.com/api/:path*" }
   ],
   "headers": [
     {
